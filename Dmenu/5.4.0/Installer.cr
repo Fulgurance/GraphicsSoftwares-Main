@@ -4,7 +4,7 @@ class Target < ISM::Software
         super
 
         makeSource( arguments:  "PREFIX=/usr                                                    \
-                                DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}   \
+                                DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath}   \
                                 clean install",
                     path:   buildDirectoryPath)
     end
