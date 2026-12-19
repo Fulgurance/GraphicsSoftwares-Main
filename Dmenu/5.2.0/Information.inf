@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://tools.suckless.org/dmenu
 DEPENDENCIES
-        @XorgBase-Main:LibX11>=1.7.2
+    @XorgBase-Main:LibX11>=1.7.2
