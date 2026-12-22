@@ -3,10 +3,10 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "PREFIX=/usr                                                    \
-                                DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath}   \
+        runMakeCommand( arguments:  "PREFIX=/usr                                                    \
+                                DESTDIR=#{stagedPath}   \
                                 clean install",
-                    path:   buildDirectoryPath)
+                    path:   buildPath)
     end
 
 end
