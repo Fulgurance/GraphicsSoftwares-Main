@@ -6,7 +6,7 @@ class Target < ISM::Software
         runMakeCommand( arguments:  "PREFIX=/usr                                                    \
                                 DESTDIR=#{stagedPath}   \
                                 clean install",
-                    path:   buildPath)
+                    path:   inSourceBuildPath)
     end
 
 end
